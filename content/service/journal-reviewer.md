@@ -1,5 +1,5 @@
 ---
 title: Journal Reviewer
-organization: TMLR, TNNLS, Neurocomputing, IJCV
+organization: TMLR, TNNLS, IJCV
 weight: 10
 ---
