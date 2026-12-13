@@ -1,5 +1,5 @@
 ---
 kind: paper
-title: One paper was accepted to Interspeech 2023 as an oral presentation!
+title: One paper was accepted for an oral presentation at Interspeech 2023!
 date: '2023-05-18'
 ---

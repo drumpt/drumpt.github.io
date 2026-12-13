@@ -1,5 +1,5 @@
 ---
 kind: paper
-title: One paper was accepted to ICML 2025 as a spotlight presentation!
+title: One paper was accepted for a spotlight presentation at ICML 2025!
 date: '2025-05-01'
 ---

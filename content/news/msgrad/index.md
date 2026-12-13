@@ -1,5 +1,5 @@
 ---
 kind: milestone
-title: I have completed my master’s thesis defense and graduated from my master's program.
+title: I successfully defended my master’s thesis and graduated from KAIST with an M.S. in Artificial Intelligence.
 date: '2024-02-23'
 ---
